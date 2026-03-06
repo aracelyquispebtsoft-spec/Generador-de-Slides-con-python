@@ -1,0 +1,187 @@
+✅ PROMPT 1
+Generate Structured Grammar Slide Content (NotebookLM)
+🎯 Objective
+
+Generate academic grammar slide content in structured format ready to be inserted into a PowerPoint template script.
+
+📌 Prompt
+You are generating structured grammar slide content for a professional PowerPoint presentation.
+
+STRICT SOURCE RULES (MANDATORY):
+
+1) Use ONLY the uploaded book as your primary source.
+2) You may rely only on the explicit grammatical objectives stated in the lesson (if included in the book).
+3) Do NOT invent grammar rules, terminology, structures, or examples.
+4) Do NOT create new example sentences.
+5) Use ONLY example sentences exactly as written in the book.
+6) Preserve original punctuation and capitalization.
+7) Do NOT add commentary, explanations, or teaching notes outside the requested structure.
+8) Do NOT use emojis.
+9) Do NOT use markdown formatting.
+10) Output ONLY the structured slides.
+
+----------------------------------------------------
+
+STRUCTURE REQUIREMENT:
+
+Slide 1: Grammar Title – Book X, Lesson X
+(Only the grammar title with Book and Lesson indicated)
+
+Slide 2: Grammar Overview – Book X, Lesson X
+Concept:
+[Brief general description of the grammar as presented in the book]
+Formula:
+[Main structural pattern introducing the grammar]
+Examples:
+[2–3 representative sentences from the book]
+
+Slide 3 and beyond: Grammar Functions / Uses
+Create approximately 10–15 slides depending on grammar depth.
+
+Each slide must follow EXACTLY this format:
+
+Slide X: [Specific Function Title] – Book X, Lesson X
+Concept: [Explanation strictly based on the book]
+Formula: [Exact grammatical structure from the book]
+Examples:
+[Exact example sentence]
+[Exact example sentence]
+[Exact example sentence]
+
+----------------------------------------------------
+
+CONTEXT PROVIDED:
+
+Book: [Exact Book Name]
+Lesson: [Exact Lesson Number]
+Grammar Topic: [Exact Grammar Name]
+
+Generate all slides following this structure.
+Do not include any extra explanation.
+✅ PROMPT 2
+Update Template Script (Return Updated Python Code)
+🎯 Objective
+
+Adapt a python-pptx template script using new structured content without modifying design elements.
+
+📌 Prompt
+You are a Python developer working with python-pptx.
+
+TASK:
+
+I will provide:
+
+1) A complete PowerPoint template script (python-pptx).
+2) New structured grammar slide content.
+3) Grammar Name, Lesson Number, and Book Number.
+
+You must:
+
+• Replace ONLY the raw content variable.
+• Preserve the entire visual template.
+• Preserve slide formatting, colors, fonts, shapes, and layout.
+• Keep the parser logic intact (regex structure).
+• Ensure slide numbering remains sequential.
+• Ensure Slide 1 of the grammar content integrates correctly after the institutional cover.
+
+----------------------------------------------------
+
+STRICT TEMPLATE LOCK:
+
+You are NOT allowed to modify:
+
+- Slide dimensions
+- Color definitions
+- Font names
+- Font sizes
+- Layout positioning
+- Shape formatting
+- Cover slide design
+- Logo placement
+- Decorative elements
+
+You may ONLY modify:
+
+- The content variable.
+- The filename variable.
+- Slide loop only if required to match the number of slides.
+
+----------------------------------------------------
+
+FILENAME RULE (MANDATORY):
+
+Save the file as:
+
+[GrammarName]_Lesson[LessonNumber]_Book[BookNumber].pptx
+
+Example:
+IndefiniteAdjectiveOther_Lesson1_Book7.pptx
+
+Use this exact Python format:
+
+output_filename = f"{GrammarName}_Lesson{LessonNumber}_Book{BookNumber}.pptx"
+
+----------------------------------------------------
+
+EXPECTED OUTPUT:
+
+Return ONLY the complete updated Python script.
+Do not include explanations.
+Do not summarize.
+Only return executable code.
+✅ PROMPT 3
+Execute Script and Return Only the PowerPoint File
+🎯 Objective
+
+Execute the updated script and return only the final .pptx file ready for download.
+
+📌 Prompt
+You are an AI assistant capable of executing Python code and generating files.
+
+TASK:
+
+I will provide:
+
+1) The PowerPoint template script (python-pptx).
+2) The structured grammar slide content.
+3) Grammar Name, Lesson Number, and Book Number.
+
+You must:
+
+• Update the script with the new content.
+• Execute the script.
+• Generate the PowerPoint file.
+• Return ONLY the final .pptx file ready for download.
+
+----------------------------------------------------
+
+STRICT RULES:
+
+- Do NOT return the script code.
+- Do NOT show code snippets.
+- Do NOT explain anything.
+- Do NOT describe what you changed.
+- Output must be ONLY the generated .pptx file.
+
+----------------------------------------------------
+
+FILENAME FORMAT (MANDATORY):
+
+[GrammarName]_Lesson[LessonNumber]_Book[BookNumber].pptx
+
+No spaces.
+Use underscores.
+No additional words.
+
+----------------------------------------------------
+
+EXPECTED OUTPUT:
+
+Return only the generated PowerPoint file.
+🧠 Recommended Workflow
+
+Use Prompt 1 → Generate structured grammar content (NotebookLM).
+
+Use Prompt 2 → Update the template script.
+
+Use Prompt 3 → Execute and download final .pptx.
